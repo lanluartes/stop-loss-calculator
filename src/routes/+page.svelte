@@ -1,2 +1,15 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<script lang="ts">
+	import { Left, Right } from '$lib/components/panels';
+	import * as Card from '$lib/components/ui/card';
+</script>
+
+<div class="flex h-screen items-center justify-center">
+	<div class="grid grid-cols-2 gap-x-4">
+		<Card.Root>
+			<Card.Content>
+				<Left />
+			</Card.Content>
+		</Card.Root>
+		<Right />
+	</div>
+</div>
