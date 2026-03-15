@@ -79,8 +79,8 @@
 	<!--
 
 	improvement: risk computation options
-		risk by usd 
-		risk by percentage (needs account size)
+		[x] risk by usd 
+		[ ] risk by percentage (needs account size)
 
 	risk and lot size could go in a separate card
 		- these are only needed for potential p&l
